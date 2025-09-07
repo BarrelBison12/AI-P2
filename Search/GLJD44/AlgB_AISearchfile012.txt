@@ -1,0 +1,7 @@
+USER = GLJD44 (Adam Johnstone),
+ALGORITHM CODE = AC, NAME OF CITY-FILE = AISearchfile012.txt,
+SIZE = 12, TOUR LENGTH = 56,
+6,1,5,4,3,9,2,8,7,0,10,11,
+NOTE = The parameter values are 'max_it' = 25 and 'num_ants' = 5555.
+RUN-TIME = 19.4 seconds.
+CERTIFICATE = 579.
